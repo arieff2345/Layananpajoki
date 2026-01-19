@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Desain Grafis</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root {
+      --primary-blue: #2563eb;
+      --secondary-blue: #1d4ed8;
+      --primary-green: #10b981;
+      --secondary-green: #059669;
+      --accent-blue: #3b82f6;
+      --accent-green: #34d399;
+    }
+
+    body {
+      background: linear-gradient(135deg, #f0f9ff 0%, #f0fdf4 100%);
+      font-family: 'Inter', sans-serif;
+    }
+
+    .card-hover {
+      transition: all 0.3s ease;
+    }
+
+    .card-hover:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(59, 130, 246, 0.3);
+    }
+
+    .best-choice {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .best-choice::after {
+      content: "Pilihan Terbaik";
+      position: absolute;
+      top: 10px;
+      right: -30px;
+      background-color: var(--primary-green);
+      color: white;
+      padding: 2px 30px;
+      font-size: 12px;
+      transform: rotate(45deg);
+    }
+
+    .highlight-badge {
+      background: linear-gradient(90deg, var(--primary-blue), var(--primary-green));
+      color: white;
+      padding: 0.25rem 0.75rem;
+      border-radius: 9999px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      margin-left: 0.5rem;
+    }
+
+    .glow-box {
+      box-shadow: 0 0 15px rgba(59, 130, 246, 0.5);
+    }
+  </style>
+</head>
+<body class="min-h-screen">
+    <nav class="bg-gradient-to-r from-blue-600 to-green-500 text-white p-4">
+        <div class="container mx-auto flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <i class="fas fa-palette text-2xl"></i>
+                <span class="text-xl font-bold">Arif Santoso</span>
+            </div>
+            <div class="hidden md:flex space-x-6 z-top">
+                <a href="../Halaman Utama/jasadesainarifsantoso.html" class="hover:text-blue-200 transition text-white drop-shadow-lg">Beranda</a>
+                <a href="../portofolio/market.html" class="hover:text-blue-200 transition text-white drop-shadow-lg">Portofolio</a>
+            </div>
+            <button id="mobile-menu-button" class="md:hidden text-white" onclick="toggleMobileMenu()">
+                <i class="fas fa-bars text-2xl"></i>
+            </button>
+            
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden absolute top-16 left-80 right-0 bg-gradient-to-r from-blue-800/80 to-green-800/80 shadow-lg transition-all duration-300 transform origin-top z-[9999]">
+                <div class="flex flex-col space-y-4 p-4">
+                    <a href="../Halaman Utama/jasadesainarifsantoso.html" class="hover:text-blue transition text-white drop-shadow-lg border-b border-white pb-2">Beranda</a>
+                    <a href="../portofolio/market.html" class="hover:text-blue transition text-white drop-shadow-lg border-b border-white pb-2">Portofolio</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <button id="back-button" class="md:hidden fixed top-4 right-4 bg-blue-600 text-white px-4 py-2 rounded-lg shadow-lg" onclick="goBack()" href="">
+        Kembali
+    </button>s
+
+<script>
+    function toggleMobileMenu() {
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenu.classList.toggle('hidden');
+    }
+
+    function goBack() {
+        window.history.back();
+    }
+</script>
+
+<br>
+<div class="subtab-content" id="follower-subtab">
+    <div class="grid md:grid-cols-3 gap-8 mb-12">
+        <div class="card-hover bg-white dark:bg-gray-800 rounded-xl p-6 shadow-lg border border-gray-200 dark:border-gray-700">
+            <div class="flex justify-between items-start mb-2">
+                <div class="text-4xl text-blue-500">
+                    <i class="fab fa-instagram"></i>
+                </div>
+                <span class="bg-blue-100 text-blue-800 text-xs px-3 py-1 rounded-full font-semibold">TERPOPULER</span>
+            </div>
+            <h3 class="text-xl font-bold mb-3 text-gray-800 dark:text-white">Instagram Follower</h3>
+            <p class="text-gray-600 dark:text-gray-400 mb-6">
+                Tingkatkan follower Instagram Anda dengan pengguna aktif dan berkualitas
+            </p>
+            <div class="space-y-4 mb-8">
+                <div class="flex justify-between items-center">
+                    <span class="text-gray-600 dark:text-gray-400">100 Follower</span>
+                    <span class="font-bold text-gray-800 dark:text-white">Rp 150.000</span>
+                </div>
+                <div class="flex justify-between items-center">
+                    <span class="text-gray-600 dark:text-gray-400">500 Follower</span>
+                    <span class="font-bold text-gray-800 dark:text-white">Rp 650.000</span>
+                </div>
+                <div class="flex justify-between items-center">
+                    <span class="text-gray-600 dark:text-gray-400">1000 Follower</span>
+                    <span class="font-bold text-gray-800 dark:text-white">Rp 1.200.000</span>
+                </div>
+                <div class="flex justify-between items-center">
+                    <span class="text-gray-600 dark:text-gray-400">5000 Follower</span>
+                    <span class="font-bold text-gray-800 dark:text-white">Rp 5.500.000</span>
+                </div>
+            </div>
+            <ul class="space-y-2 mb-6 text-gray-600 dark:text-gray-400">
+                <li class="flex items-start">
+                    <i class="fas fa-check text-emerald-500 mr-3 mt-1"></i>
+                    <span>Follower aktif dan berkualitas</span>
+                </li>
+                <li class="flex items-start">
+                    <i class="fas fa-check text-emerald-500 mr-3 mt-1"></i>
+                    <span>Target sesuai niche bisnis Anda</span>
+                </li>
+                <li class="flex items-start">
+                    <i class="fas fa-check text-emerald-500 mr-3 mt-1"></i>
+                    <span>Garansi 30 hari</span>
+                </li>
+            </ul>
+            <button class="w-full bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white py-3 px-4 rounded-lg transition-all">
+                Pesan Sekarang
+            </button>
+        </div>
+
+        <div class="card-hover bg-white dark:bg-gray-800 rounded-xl p-6 shadow-lg border-2 border-green-500 relative">
+            <div class="absolute -top-3 -left-3 bg-green-500 text-white rounded-full w-10 h-10 flex items-center justify-center">
+                <i class="fas fa-bolt"></i>
+            </div>
+            <div class="flex justify-between items-start mb-2">
+                <div class="text-4xl text-green-500">
+                    <i class="fab fa-tiktok"></i>
+                </div>
+                <span class="bg-green-100 text-green-800 text-xs px-3 py-1 rounded-full font-semibold">TRENDING</span>
+            </div>
+            <h3 class="text-xl font-bold mb-3 text-gray-800 dark:text-white">TikTok Follower</h3>
+            <p class="text-gray-600 dark:text-gray-400 mb-6">
+                Raih pertumbuhan follower TikTok yang cepat dan organik
+            </p>
+            <div class="space-y-4 mb-8">
+                <div class="flex justify-between items-center">
+                    <span class="text-gray-600 dark:text-gray-400">100 Follower</span>
+                    <span class="font-bold text-gray-800 dark:text-white">Rp 200.000</span>
+                </div>
+                <div class="flex justify-between items-center">
+                    <span class="text-gray-600 dark:text-gray-400">500 Follower</span>
+                    <span class="font-bold text-gray-800 dark:text-white">Rp 900.000</span>
+                </div>
+                <div class="flex justify-between items-center">
+                    <span class="text-gray-600 dark:text-gray-400">1000 Follower</span>
+                    <span class="font-bold text-gray-800 dark:text-white">Rp 1.700.000</span>
+                </div>
+                <div class="flex justify-between items-center">
+                    <span class="text-gray-600 dark:text-gray-400">5000 Follower</span>
+                    <span class="font-bold text-gray-800 dark:text-white">Rp 8.500.000</span>
+                </div>
+            </div>
+            <ul class="space-y-2 mb-6 text-gray-600 dark:text-gray-400">
+                <li class="flex items-start">
+                    <i class="fas fa-check text-emerald-500 mr-3 mt-1"></i>
+                    <span>Follower aktif pengguna asli</span>
+                </li>
+                <li class="flex items-start">
+                    <i class="fas fa-check text-emerald-500 mr-3 mt-1"></i>
+                    <span>Peningkatan engagement nyata</span>
+                </li>
+                <li class="flex items-start">
+                    <i class="fas fa-check text-emerald-500 mr-3 mt-1"></i>
+                    <span>Target lokasi spesifik</span>
+                </li>
+            </ul>
+            <button class="w-full bg-gradient-to-r from-green-500 to-green-600 hover:from-green-600 hover:to-green-700 text-white py-3 px-4 rounded-lg transition-all">
+                Pilihan Terbaik
+            </button>
+        </div>
+
+        <div class="card-hover bg-white dark:bg-gray-800 rounded-xl p-6 shadow-lg border border-gray-200 dark:border-gray-700">
+            <div class="text-4xl text-red-500 mb-2">
+                <i class="fab fa-youtube"></i>
+            </div>
+            <h3 class="text-xl font-bold mb-3 text-gray-800 dark:text-white">YouTube Subscriber</h3>
+            <p class="text-gray-600 dark:text-gray-400 mb-6">
+                Tingkatkan subscriber YouTube Anda dengan viewer potensial
+            </p>
+            <div class="space-y-4 mb-8">
+                <div class="flex justify-between items-center">
+                    <span class="text-gray-600 dark:text-gray-400">100 Subscriber</span>
+                    <span class="font-bold text-gray-800 dark:text-white">Rp 300.000</span>
+                </div>
+                <div class="flex justify-between items-center">
+                    <span class="text-gray-600 dark:text-gray-400">500 Subscriber</span>
+                    <span class="font-bold text-gray-800 dark:text-white">Rp 1.400.000</span>
+                </div>
+                <div class="flex justify-between items-center">
+                    <span class="text-gray-600 dark:text-gray-400">1000 Subscriber</span>
+                    <span class="font-bold text-gray-800 dark:text-white">Rp 2.500.000</span>
+                </div>
+                <div class="flex justify-between items-center">
+                    <span class="text-gray-600 dark:text-gray-400">5000 Subscriber</span>
+                    <span class="font-bold text-gray-800 dark:text-white">Rp 12.000.000</span>
+                </div>
+            </div>
+            <ul class="space-y-2 mb-6 text-gray-600 dark:text-gray-400">
+                <li class="flex items-start">
+                    <i class="fas fa-check text-emerald-500 mr-3 mt-1"></i>
+                    <span>Subscriber aktif</span>
+                </li>
+                <li class="flex items-start">
+                    <i class="fas fa-check text-emerald-500 mr-3 mt-1"></i>
+                    <span>Meningkatkan watch time</span>
+                </li>
+                <li class="flex items-start">
+                    <i class="fas fa-check text-emerald-500 mr-3 mt-1"></i>
+                    <span>Garansi tidak drop</span>
+                </li>
+            </ul>
+            <button class="w-full bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white py-3 px-4 rounded-lg transition-all">
+                Pesan Sekarang
+            </button>
+        </div>
+    </div>
+
+    <div class="p-8 rounded-xl" style="background: linear-gradient(135deg, rgba(16, 185, 129, 0.1) 0%, rgba(37, 99, 235, 0.1) 100%);">
+        <div class="flex flex-col lg:flex-row justify-between items-center">
+            <div class="lg:w-2/3 mb-6 lg:mb-0">
+                <h3 class="text-2xl font-bold text-gray-800 dark:text-black mb-3">Konsultasi Growth Gratis!</h3>
+                <p class="text-lg text-gray-600 dark:text-gray-800">
+                    Tidak yakin paket mana yang terbaik untuk Anda? Konsultasikan gratis dengan ahli sosial media kami untuk strategi terbaik meningkatkan audience Anda.
+                </p>
+            </div>
+            <button class="whitespace-nowrap bg-gradient-to-r from-green-500 to-blue-500 hover:from-green-600 hover:to-blue-600 text-white px-8 py-3 rounded-full transition-all flex items-center">
+                <i class="fas fa-comments mr-2"></i> Mulai Konsultasi
+            </button>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
